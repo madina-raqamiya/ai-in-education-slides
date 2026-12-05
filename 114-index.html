@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#0E1630">
+<title>الذكاء الاصطناعي في التعليم</title>
+<style>
+@font-face{font-family:'Tajawal';src:url('105-Tajawal-Regular.ttf');font-weight:400;font-display:swap}
+@font-face{font-family:'Tajawal';src:url('106-Tajawal-Bold.ttf');font-weight:700;font-display:swap}
+@font-face{font-family:'Tajawal';src:url('107-Tajawal-ExtraBold.ttf');font-weight:800;font-display:swap}
+html,body{margin:0;padding:0;height:100%;background:#0B1228;overflow:hidden;
+  font-family:'Tajawal',system-ui,sans-serif;-webkit-text-size-adjust:100%}
+#frame{position:absolute;overflow:hidden;background:#0E1630}
+#slide{position:absolute;left:0;top:0;width:100%;height:100%;opacity:1;display:block}
+#slide.on{opacity:1}
+#hot,#ov{position:absolute;left:0;top:0;width:100%;height:100%}
+#ov{pointer-events:none}
+.hot{position:absolute;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.fb{position:absolute;display:flex;align-items:center;padding:0 calc(var(--k)*22px);
+  border-radius:calc(var(--k)*6px);font-size:calc(var(--k)*20px);font-weight:800;line-height:1.45}
+.fb.ok{background:rgba(46,158,91,.20);border:calc(var(--k)*2px) solid rgba(99,216,155,.75);color:#BEF3D2}
+.fb.no{background:rgba(226,67,91,.18);border:calc(var(--k)*2px) solid rgba(255,154,168,.72);color:#FFD6DC}
+.fb b{color:#FFF6E9;margin-left:.45em}
+.ringtxt{position:absolute;right:39.83%;width:20.35%;top:24.22%;height:36.46%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;color:#F2B441}
+.ringtxt .big{font-weight:800;font-size:calc(var(--k)*82px);line-height:1}
+.ringtxt .big span{font-size:calc(var(--k)*34px);opacity:.75}
+.ringtxt .cap{font-size:calc(var(--k)*17px);font-weight:700;color:#FFF6E9;opacity:.7;margin-top:calc(var(--k)*8px)}
+.stars{position:absolute;right:31.1%;width:37.8%;top:67.7%;text-align:center;
+  font-size:calc(var(--k)*46px);letter-spacing:calc(var(--k)*9px);color:#F2B441;line-height:1}
+.rmsg{position:absolute;right:23.84%;width:52.33%;top:78.1%;text-align:center;
+  font-size:calc(var(--k)*22px);font-weight:800;color:#FFF6E9}
+.slot{position:absolute;display:flex;align-items:center;justify-content:flex-end}
+.slot.starslot{font-size:calc(var(--k)*24px);letter-spacing:calc(var(--k)*3px);color:#F2B441;line-height:1}
+.slot.ptslot{font-weight:800;font-size:calc(var(--k)*18px);color:#6B6480}
+#rotate{display:none;position:absolute;left:0;right:0;bottom:0;top:auto;padding:10px 14px;text-align:center;
+  background:#141D3C;color:#F2B441;font-size:14px;font-weight:700;z-index:5}
+</style>
+</head>
+<body>
+<div id="frame">
+  <img id="slide" src="73-home.jpg" alt="الذكاء الاصطناعي في التعليم">
+  <div id="hot"></div>
+  <div id="ov"></div>
+</div>
+<div id="rotate">لف الموبايل بالعرض تشوف الشاشة كاملة</div>
+<script src="slides.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
