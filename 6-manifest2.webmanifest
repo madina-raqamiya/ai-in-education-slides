@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "الذكاء الاصطناعي في التعليم",
+  "short_name": "الذكاء الاصطناعي",
+  "description": "شرائح تفاعلية عن الذكاء الاصطناعي في التعليم: أدوات المعلم والطالب، كتابة البرومبت، والأخلاقيات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B1228",
+  "theme_color": "#0E1630",
+  "categories": ["education"],
+  "icons": [
+    {"src": "mask-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "mask-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "mask-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "mask-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
