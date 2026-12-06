@@ -4,16 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="theme-color" content="#0E1630">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="الذكاء الاصطناعي">
 <title>الذكاء الاصطناعي في التعليم</title>
+<link rel="manifest" href="10-manifest3.webmanifest">
+<link rel="apple-touch-icon" href="5-apple-touch-icon.png">
+<link rel="icon" type="image/png" href="9-mask-icon-512.png">
 <style>
 @font-face{font-family:'Tajawal';src:url('105-Tajawal-Regular.ttf');font-weight:400;font-display:swap}
 @font-face{font-family:'Tajawal';src:url('106-Tajawal-Bold.ttf');font-weight:700;font-display:swap}
 @font-face{font-family:'Tajawal';src:url('107-Tajawal-ExtraBold.ttf');font-weight:800;font-display:swap}
 html,body{margin:0;padding:0;height:100%;background:#0B1228;overflow:hidden;
   font-family:'Tajawal',system-ui,sans-serif;-webkit-text-size-adjust:100%}
-#frame{position:absolute;overflow:hidden;background:#0E1630}
+/* الشكل الافتراضي يعمل بدون أي جافاسكربت: الصورة الأولى ظاهرة دائماً */
+#frame{position:absolute;left:0;width:100%;height:calc(100vw*768/1376);
+  top:calc(50% - (100vw*768/1376)/2);overflow:hidden;background:#0E1630}
 #slide{position:absolute;left:0;top:0;width:100%;height:100%;opacity:1;display:block}
-#slide.on{opacity:1}
 #hot,#ov{position:absolute;left:0;top:0;width:100%;height:100%}
 #ov{pointer-events:none}
 .hot{position:absolute;cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -34,7 +42,7 @@ html,body{margin:0;padding:0;height:100%;background:#0B1228;overflow:hidden;
 .slot{position:absolute;display:flex;align-items:center;justify-content:flex-end}
 .slot.starslot{font-size:calc(var(--k)*24px);letter-spacing:calc(var(--k)*3px);color:#F2B441;line-height:1}
 .slot.ptslot{font-weight:800;font-size:calc(var(--k)*18px);color:#6B6480}
-#rotate{display:none;position:absolute;left:0;right:0;bottom:0;top:auto;padding:10px 14px;text-align:center;
+#rotate{display:none;position:absolute;left:0;right:0;bottom:0;padding:10px 14px;text-align:center;
   background:#141D3C;color:#F2B441;font-size:14px;font-weight:700;z-index:5}
 </style>
 </head>
@@ -47,5 +55,14 @@ html,body{margin:0;padding:0;height:100%;background:#0B1228;overflow:hidden;
 <div id="rotate">لف الموبايل بالعرض تشوف الشاشة كاملة</div>
 <script src="slides.js"></script>
 <script src="app.js"></script>
+<script>
+try {
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('7-sw2.js').catch(function () {});
+    });
+  }
+} catch (e) {}
+</script>
 </body>
 </html>
